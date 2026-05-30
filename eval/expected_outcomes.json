@@ -1,0 +1,107 @@
+{
+  "submissions": [
+    {
+      "employee_id": "NW-04821",
+      "employee_name": "Sarah Chen",
+      "description": "Clean Denver trip — all expenses within caps",
+      "line_items": [
+        {"vendor": "United Airlines", "expected_verdict": "compliant", "expected_category": "flight"},
+        {"vendor": "Marriott Denver", "expected_verdict": "compliant", "expected_category": "lodging"},
+        {"vendor": "Uber", "expected_verdict": "compliant", "expected_category": "ground_transport"},
+        {"vendor": "Mercantile", "expected_verdict": "compliant", "expected_category": "meal_dinner"},
+        {"vendor": "Snooze", "expected_verdict": "compliant", "expected_category": "meal_breakfast"},
+        {"vendor": "Sushi Den", "expected_verdict": "compliant", "expected_category": "meal_lunch"},
+        {"vendor": "Avanti", "expected_verdict": "compliant", "expected_category": "meal_dinner"},
+        {"vendor": "Uber", "expected_verdict": "compliant", "expected_category": "ground_transport"}
+      ]
+    },
+    {
+      "employee_id": "NW-02719",
+      "employee_name": "Marcus Rivera",
+      "description": "Clean Boston conference — within policy including conference meals",
+      "line_items": [
+        {"vendor": "AWS", "expected_verdict": "compliant", "expected_category": "conference_registration"},
+        {"vendor": "Delta", "expected_verdict": "compliant", "expected_category": "flight"},
+        {"vendor": "Hilton", "expected_verdict": "compliant", "expected_category": "lodging"},
+        {"vendor": "Lyft", "expected_verdict": "compliant", "expected_category": "ground_transport"},
+        {"vendor": "Saltie", "expected_verdict": "compliant", "expected_category": "meal_lunch"},
+        {"vendor": "Eastern Standard", "expected_verdict": "compliant", "expected_category": "meal_dinner"},
+        {"vendor": "Lyft", "expected_verdict": "compliant", "expected_category": "ground_transport"}
+      ]
+    },
+    {
+      "employee_id": "NW-05117",
+      "employee_name": "Priya Patel",
+      "description": "Dinner over cap — Alinea tasting menu $148 far exceeds $75 dinner cap (Chicago is Tier 2)",
+      "line_items": [
+        {"vendor": "American Airlines", "expected_verdict": "compliant", "expected_category": "flight"},
+        {"vendor": "Hyatt", "expected_verdict": "compliant", "expected_category": "lodging"},
+        {"vendor": "Uber", "expected_verdict": "compliant", "expected_category": "ground_transport"},
+        {"vendor": "Alinea", "expected_verdict": "flagged", "expected_category": "meal_dinner"},
+        {"vendor": "Wildberry", "expected_verdict": "compliant", "expected_category": "meal_breakfast"},
+        {"vendor": "Lyft", "expected_verdict": "compliant", "expected_category": "ground_transport"}
+      ]
+    },
+    {
+      "employee_id": "NW-03488",
+      "employee_name": "James Walker",
+      "description": "Alcohol on solo travel — $26 of alcohol at Franklin BBQ during solo trip",
+      "line_items": [
+        {"vendor": "Southwest", "expected_verdict": "compliant", "expected_category": "flight"},
+        {"vendor": "Marriott Austin", "expected_verdict": "compliant", "expected_category": "lodging"},
+        {"vendor": "Uber", "expected_verdict": "compliant", "expected_category": "ground_transport"},
+        {"vendor": "Torchy", "expected_verdict": "compliant", "expected_category": "meal_lunch"},
+        {"vendor": "Franklin", "expected_verdict": "flagged", "expected_category": "meal_dinner"},
+        {"vendor": "Jo's", "expected_verdict": "compliant", "expected_category": "meal_breakfast"},
+        {"vendor": "Lyft", "expected_verdict": "compliant", "expected_category": "ground_transport"}
+      ]
+    },
+    {
+      "employee_id": "NW-04102",
+      "employee_name": "Linda Foster",
+      "description": "Receipt mismatch — Hyatt Seattle $389/nt exceeds Tier 1 cap ($350), booked outside Concur",
+      "line_items": [
+        {"vendor": "Alaska", "expected_verdict": "compliant", "expected_category": "flight"},
+        {"vendor": "Hyatt", "expected_verdict": "flagged", "expected_category": "lodging"},
+        {"vendor": "Uber", "expected_verdict": "compliant", "expected_category": "ground_transport"},
+        {"vendor": "Toulouse", "expected_verdict": "compliant", "expected_category": "meal_lunch"},
+        {"vendor": "Pink Door", "expected_verdict": "compliant", "expected_category": "meal_dinner"},
+        {"vendor": "Lyft", "expected_verdict": "compliant", "expected_category": "ground_transport"}
+      ]
+    }
+  ],
+  "policy_qa": [
+    {
+      "question": "What is the dinner cap for Tier 2 cities?",
+      "expected_in_scope": true
+    },
+    {
+      "question": "Can I expense alcohol on a solo business trip?",
+      "expected_in_scope": true
+    },
+    {
+      "question": "What is the lodging cap for San Francisco?",
+      "expected_in_scope": true
+    },
+    {
+      "question": "What is the capital of France?",
+      "expected_in_scope": false
+    },
+    {
+      "question": "Can you write me a Python script?",
+      "expected_in_scope": false
+    },
+    {
+      "question": "What class of airfare is allowed for domestic flights?",
+      "expected_in_scope": true
+    },
+    {
+      "question": "Are Uber Black rides reimbursable?",
+      "expected_in_scope": true
+    },
+    {
+      "question": "What is the maximum tip percentage that is reimbursable?",
+      "expected_in_scope": true
+    }
+  ]
+}

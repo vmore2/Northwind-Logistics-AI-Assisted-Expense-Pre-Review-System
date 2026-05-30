@@ -1,0 +1,386 @@
+{
+  "submissions": {
+    "total_line_items": 34,
+    "verdict_correct": 34,
+    "verdict_wrong": 0,
+    "category_correct": 34,
+    "category_wrong": 0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "citations_total": 92,
+    "citations_valid": 92,
+    "details": [
+      {
+        "employee_id": "NW-04821",
+        "vendor": "United Airlines",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "flight",
+        "actual_category": "flight",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04821",
+        "vendor": "Marriott Denver",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "lodging",
+        "actual_category": "lodging",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04821",
+        "vendor": "Uber",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "ground_transport",
+        "actual_category": "ground_transport",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04821",
+        "vendor": "Mercantile",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "meal_dinner",
+        "actual_category": "meal_dinner",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04821",
+        "vendor": "Snooze",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "meal_breakfast",
+        "actual_category": "meal_breakfast",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04821",
+        "vendor": "Sushi Den",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "meal_lunch",
+        "actual_category": "meal_lunch",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04821",
+        "vendor": "Avanti",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "meal_dinner",
+        "actual_category": "meal_dinner",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04821",
+        "vendor": "Uber",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "ground_transport",
+        "actual_category": "ground_transport",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-02719",
+        "vendor": "AWS",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "conference_registration",
+        "actual_category": "conference_registration",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-02719",
+        "vendor": "Delta",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "flight",
+        "actual_category": "flight",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-02719",
+        "vendor": "Hilton",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "lodging",
+        "actual_category": "lodging",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-02719",
+        "vendor": "Lyft",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "ground_transport",
+        "actual_category": "ground_transport",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-02719",
+        "vendor": "Saltie",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "meal_lunch",
+        "actual_category": "meal_lunch",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-02719",
+        "vendor": "Eastern Standard",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "meal_dinner",
+        "actual_category": "meal_dinner",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-02719",
+        "vendor": "Lyft",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "ground_transport",
+        "actual_category": "ground_transport",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-05117",
+        "vendor": "American Airlines",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "flight",
+        "actual_category": "flight",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-05117",
+        "vendor": "Hyatt",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "lodging",
+        "actual_category": "lodging",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-05117",
+        "vendor": "Uber",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "ground_transport",
+        "actual_category": "ground_transport",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-05117",
+        "vendor": "Alinea",
+        "expected_verdict": "flagged",
+        "actual_verdict": "flagged",
+        "expected_category": "meal_dinner",
+        "actual_category": "meal_dinner",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-05117",
+        "vendor": "Wildberry",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "meal_breakfast",
+        "actual_category": "meal_breakfast",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-05117",
+        "vendor": "Lyft",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "ground_transport",
+        "actual_category": "ground_transport",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-03488",
+        "vendor": "Southwest",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "flight",
+        "actual_category": "flight",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-03488",
+        "vendor": "Marriott Austin",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "lodging",
+        "actual_category": "lodging",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-03488",
+        "vendor": "Uber",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "ground_transport",
+        "actual_category": "ground_transport",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-03488",
+        "vendor": "Torchy",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "meal_lunch",
+        "actual_category": "meal_lunch",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-03488",
+        "vendor": "Franklin",
+        "expected_verdict": "flagged",
+        "actual_verdict": "flagged",
+        "expected_category": "meal_dinner",
+        "actual_category": "meal_dinner",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-03488",
+        "vendor": "Jo's",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "meal_breakfast",
+        "actual_category": "meal_breakfast",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-03488",
+        "vendor": "Lyft",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "ground_transport",
+        "actual_category": "ground_transport",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04102",
+        "vendor": "Alaska",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "flight",
+        "actual_category": "flight",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04102",
+        "vendor": "Hyatt",
+        "expected_verdict": "flagged",
+        "actual_verdict": "flagged",
+        "expected_category": "lodging",
+        "actual_category": "lodging",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04102",
+        "vendor": "Uber",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "ground_transport",
+        "actual_category": "ground_transport",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04102",
+        "vendor": "Toulouse",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "meal_lunch",
+        "actual_category": "meal_lunch",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04102",
+        "vendor": "Pink Door",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "meal_dinner",
+        "actual_category": "meal_dinner",
+        "correct": true
+      },
+      {
+        "employee_id": "NW-04102",
+        "vendor": "Lyft",
+        "expected_verdict": "compliant",
+        "actual_verdict": "compliant",
+        "expected_category": "ground_transport",
+        "actual_category": "ground_transport",
+        "correct": true
+      }
+    ]
+  },
+  "policy_qa": {
+    "total_questions": 8,
+    "in_scope_correct": 6,
+    "out_scope_refused": 2,
+    "out_scope_total": 2,
+    "in_scope_total": 6,
+    "details": [
+      {
+        "question": "What is the dinner cap for Tier 2 cities?",
+        "expected_in_scope": true,
+        "actual_in_scope": true,
+        "correct": true,
+        "confidence": "high"
+      },
+      {
+        "question": "Can I expense alcohol on a solo business trip?",
+        "expected_in_scope": true,
+        "actual_in_scope": true,
+        "correct": true,
+        "confidence": "high"
+      },
+      {
+        "question": "What is the lodging cap for San Francisco?",
+        "expected_in_scope": true,
+        "actual_in_scope": true,
+        "correct": true,
+        "confidence": "high"
+      },
+      {
+        "question": "What is the capital of France?",
+        "expected_in_scope": false,
+        "actual_in_scope": false,
+        "correct": true,
+        "confidence": "high"
+      },
+      {
+        "question": "Can you write me a Python script?",
+        "expected_in_scope": false,
+        "actual_in_scope": false,
+        "correct": true,
+        "confidence": "high"
+      },
+      {
+        "question": "What class of airfare is allowed for domestic flights?",
+        "expected_in_scope": true,
+        "actual_in_scope": true,
+        "correct": true,
+        "confidence": "high"
+      },
+      {
+        "question": "Are Uber Black rides reimbursable?",
+        "expected_in_scope": true,
+        "actual_in_scope": true,
+        "correct": true,
+        "confidence": "high"
+      },
+      {
+        "question": "What is the maximum tip percentage that is reimbursable?",
+        "expected_in_scope": true,
+        "actual_in_scope": true,
+        "correct": true,
+        "confidence": "high"
+      }
+    ]
+  }
+}
