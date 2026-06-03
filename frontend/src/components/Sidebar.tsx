@@ -19,8 +19,8 @@ export function Sidebar() {
       <div className="sidebar-brand">
         <div className="sidebar-brand-icon">🏢</div>
         <div>
-          <h1>Northwind</h1>
-          <p>Expense Review</p>
+          <h1>Sentinel</h1>
+          <p>Compliance Engine</p>
         </div>
       </div>
 
@@ -42,7 +42,7 @@ export function Sidebar() {
           Northwind Logistics
         </div>
         <div style={{ fontSize: "11px", color: "var(--text-muted)", marginTop: "2px" }}>
-          AI-Assisted Expense Review v1.0
+          Compliance Engine v1.0
         </div>
       </div>
     </aside>

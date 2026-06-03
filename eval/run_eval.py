@@ -184,7 +184,7 @@ def evaluate_policy_qa(api_url: str, expected: dict) -> dict:
 def print_report(submission_results: dict, qa_results: dict):
     """Print a formatted evaluation report."""
     print("\n" + "=" * 70)
-    print("  NORTHWIND EXPENSE REVIEW — EVALUATION REPORT")
+    print("  SENTINEL EXPENSE COMPLIANCE — EVALUATION REPORT")
     print("=" * 70)
 
     total = submission_results["total_line_items"]
@@ -222,7 +222,7 @@ def print_report(submission_results: dict, qa_results: dict):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Northwind Expense Review — Evaluation Harness")
+    parser = argparse.ArgumentParser(description="Sentinel Expense Compliance — Evaluation Harness")
     parser.add_argument("--expected", required=True, help="Path to expected outcomes JSON file")
     parser.add_argument("--api-url", default="http://localhost:8000", help="Backend API URL")
     parser.add_argument("--output", default=None, help="Optional: save results to JSON file")

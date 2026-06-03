@@ -25,7 +25,7 @@ logger = logging.getLogger(__name__)
 async def lifespan(app: FastAPI):
     """Startup: init DB, seed employees, ingest policies."""
     logger.info("=" * 60)
-    logger.info("🚀  Northwind Expense Review — Starting up")
+    logger.info("🚀  Sentinel Expense Compliance Engine — Starting up")
     logger.info("=" * 60)
 
     # 1. Initialize database tables
@@ -64,8 +64,8 @@ async def lifespan(app: FastAPI):
 
 # ── App ───────────────────────────────────────────────────────────────────
 app = FastAPI(
-    title="Northwind Expense Review API",
-    description="AI-assisted expense pre-review system for Northwind Logistics",
+    title="Sentinel Expense Compliance API",
+    description="Sentinel: RAG-driven multimodal expense compliance engine for Northwind Logistics",
     version="1.0.0",
     lifespan=lifespan,
 )
@@ -90,7 +90,7 @@ app.include_router(policy_qa.router)
 @app.get("/")
 def root():
     return {
-        "name": "Northwind Expense Review API",
+        "name": "Sentinel Expense Compliance API",
         "version": "1.0.0",
         "status": "running",
         "docs": "/docs",

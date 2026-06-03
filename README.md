@@ -1,4 +1,4 @@
-# Northwind Logistics — AI-Assisted Expense Pre-Review System
+# Sentinel: RAG-Driven Multimodal Expense Compliance Engine
 
 An intelligent expense pre-review system that uses GPT-4o to extract receipt data, check compliance against a 30-page corporate policy library, and present cited verdicts to human reviewers.
 
